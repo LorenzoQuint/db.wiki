@@ -36,7 +36,7 @@ Keywords:
 
 
 
-![](https://www.camscanner.com/share/show?encrypt_id=MHg0MzRkM2NiMw%3D%3D&sid=85F4DF3010A643BDHX7TR7C8)
+![](https://d82.camscanner.com/sync/download_resize_jpg?folder_name=CamScanner_Page&file_name=9V7Vdagh96UWt2ePbTKJAr6P.jpg&_t=1557402746&pixel=1024)
 
 _The design consists of the three most important elements in her wallet:_
 _Red is for healthcare_
