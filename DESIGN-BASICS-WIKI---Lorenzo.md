@@ -35,13 +35,12 @@ Keywords:
 - voorstelling -> ontdekken 
 
 
-
 ![](https://d82.camscanner.com/sync/download_resize_jpg?folder_name=CamScanner_Page&file_name=9V7Vdagh96UWt2ePbTKJAr6P.jpg&_t=1557402746&pixel=1024)
 
 _The design consists of the three most important elements in her wallet:_
-_Red is for healthcare_
-_Green is for culture_
-_Blue is money_
+_* Red is for healthcare_
+_* Green is for culture_
+_* Blue is money_
 
 
 
