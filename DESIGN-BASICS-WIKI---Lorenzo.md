@@ -60,6 +60,8 @@ _In this lesson you will also choose the most favourite of the 3 objects and def
 
 ## Define your target group
 ## Empathy Map
+
+
 ## Define Design Challenge 
 
 ## INTERVIEWS 
