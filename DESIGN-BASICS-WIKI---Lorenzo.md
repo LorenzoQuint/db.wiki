@@ -61,7 +61,7 @@ _In this lesson you will also choose the most favourite of the 3 objects and def
 ## Define your target group
 ## Empathy Map
 ![original](https://gamestorming.com/update-to-the-empathy-map/empathy-map-006-png/)
-![my version](https://www.camscanner.com/share/show?encrypt_id=MHg0MzRkM2NiMw%3D%3D&sid=5E417231B7E743F7e1Ah573C)
+![my version](https://d82.intsig.net/sync/download_resize_jpg?user_id=1129135283&sid=5E417231B7E743F7e1Ah573C&folder_name=CamScanner_Page&file_name=3Uaa1fEP2Ef6CSaCBbYt45y7.jpg&pixel=1024)
 ## Define Design Challenge 
 
 ## INTERVIEWS 
