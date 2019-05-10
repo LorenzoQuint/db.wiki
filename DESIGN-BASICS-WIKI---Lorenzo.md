@@ -90,11 +90,66 @@ So how do you react to this feeling, what do you do?
 
 
 
-Ivanka is 28 years old. ![Interview with Ivanka](https://scontent-ams3-1.xx.fbcdn.net/v/t1.0-9/13715990_921060391335819_2445874848753847351_n.jpg?_nc_cat=101&_nc_ht=scontent-ams3-1.xx&oh=8e9e812662889ee67422adaaf865f825&oe=5D5BF33C)*
+ ![Interview with Ivanka, 28 years old. From Zwijndrecht. She works in the chess museum.   ](https://scontent-ams3-1.xx.fbcdn.net/v/t1.0-9/13715990_921060391335819_2445874848753847351_n.jpg?_nc_cat=101&_nc_ht=scontent-ams3-1.xx&oh=8e9e812662889ee67422adaaf865f825&oe=5D5BF33C)*
 
-
+She used to study Art  & Design and that creativity is something where here passion lies. 
 
 ## END PRODUCT 
+
+
+MANIFESTO 
+
+> 
+MANIFESTO
+
+“GENERATION WHY”
+
+We are a group of people from 
+in between 20 and 30 years old.
+
+On sites like wikipedia we are often called “Generation Y”
+
+Our situations all have one red line.
+Our lives haven’t been one clear path.  
+We are currently dealing or we know the feeling 
+of not knowing what to want out of life. 
+
+This has been labeled “The Quarterlife Crisis”
+It used to also have the name “Identity Crisis”
+
+Just like a “regular” person, we went to school and have or had jobs. 
+To escape from these thoughts, we party, we experiment and hang out. 
+And at some point, when the music’s over. We contemplate. 
+The contemplation raises the questions like. 
+Starting with thoughts
+“I have had a nice time.”
+
+After that the questions raise:
+“Where are we right now?”
+ ‘‘What do we still need to do?”
+
+And at some point, there is the feeling. 
+“Is this it?”
+“Do I want this?”
+“Is the way I want to go?”
+“Is this what it is going to be like for the rest of my life?”
+
+What we do with these thoughts? 
+Sometimes we get lost in them and become sad 
+because we have the fear of missing out. 
+
+But after comparing ourselves to other people
+
+We go on!
+
+We continue with this insecure feeling 
+because we established a coping mechanism. 
+
+This coping mechanism allows us to grow from 
+insecurity towar
+
+Focussing on what’s important and 
+directing ourselves to our comfort. 
 
 
 
